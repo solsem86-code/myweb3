@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Book</title>
+</head>
+<body>
+
+<h2>도서등록</h2>
+
+<form action="/book" method="post">
+
+    <input type="text" name="id" placeholder="번호"><br>
+    <input type="text" name="title" placeholder="제목"><br>
+    <input type="text" name="author" placeholder="저자"><br>
+    <input type="number" name="price" placeholder="가격"><br>
+
+    <button type="submit">등록</button>
+
+</form>
+
+<hr>
+<h2>도서 수정</h2>
+
+<form action="/book/update" method="post">
+
+    번호 <input type="text" name="id" placeholder="수정할 번호"><br>
+
+    제목 <input type="text" name="title"><br>
+
+    저자 <input type="text" name="author"><br>
+
+    가격 <input type="number" name="price"><br>
+
+    <button type="submit">수정</button>
+
+</form>
+
+<hr>
+
+<h2>도서 삭제</h2>
+
+<form action="/book/delete" method="post">
+
+    번호 <input type="text" name="id" placeholder="삭제할 번호"><br>
+
+    <button type="submit">삭제</button>
+</form>
+
+</body>
+</html>
+
+

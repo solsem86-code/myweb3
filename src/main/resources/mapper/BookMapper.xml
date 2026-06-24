@@ -1,0 +1,24 @@
+<mapper namespace="com.kh.book.mapper.BookMapper">
+
+    <insert id="insertBook">
+        INSERT INTO BOOK (ID, TITLE, AUTHOR, PRICE)
+        VALUES (BOOK_SEQ.NEXTVAL, #{title}, #{author}, #{price})
+    </insert>
+
+    <select id="getList" resultType="com.kh.book.vo.BookVo">
+        SELECT * FROM BOOK ORDER BY ID DESC
+    </select>
+
+    <update id="updateBook">
+        UPDATE BOOK
+        SET TITLE = #{title},
+        AUTHOR = #{author},
+        PRICE = #{price}
+        WHERE ID = #{id}
+    </update>
+
+    <delete id="deleteBook" parameterType="long">
+        DELETE FROM BOOK WHERE ID = #{id}
+    </delete>
+
+</mapper>
